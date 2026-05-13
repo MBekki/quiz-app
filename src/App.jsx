@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import questionsData from './data/index.json'; // your JSON
+import questionsData from './data/index.json';
 
 function shuffleArray(array) {
     return [...array].sort(() => Math.random() - 0.5);
@@ -13,13 +13,11 @@ export default function App() {
     const [checkedAnswers, setCheckedAnswers] = useState({});
 
     useEffect(() => {
-        // random 30 questions + shuffle options
-        const shuffledQuestions = shuffleArray(questionsData)
-            .slice(0, 30)
-            .map(q => ({
-                ...q,
-                options: shuffleArray(q.options),
-            }));
+        // shuffle all questions
+        const shuffledQuestions = shuffleArray(questionsData).map(q => ({
+            ...q,
+            options: shuffleArray(q.options),
+        }));
 
         setQuestions(shuffledQuestions);
     }, []);
@@ -27,28 +25,28 @@ export default function App() {
     const currentQuestion = questions[currentIndex];
 
     const handleSelect = index => {
-        setSelectedAnswers({
-            ...selectedAnswers,
+        setSelectedAnswers(prev => ({
+            ...prev,
             [currentIndex]: index,
-        });
+        }));
     };
 
     const handleCheck = () => {
-        setCheckedAnswers({
-            ...checkedAnswers,
+        setCheckedAnswers(prev => ({
+            ...prev,
             [currentIndex]: true,
-        });
+        }));
     };
 
     const next = () => {
         if (currentIndex < questions.length - 1) {
-            setCurrentIndex(currentIndex + 1);
+            setCurrentIndex(prev => prev + 1);
         }
     };
 
     const prev = () => {
         if (currentIndex > 0) {
-            setCurrentIndex(currentIndex - 1);
+            setCurrentIndex(prev => prev - 1);
         }
     };
 
@@ -57,9 +55,10 @@ export default function App() {
 
         questions.forEach((q, i) => {
             const selectedIndex = selectedAnswers[i];
+
             if (
                 selectedIndex !== undefined &&
-                q.options[selectedIndex].isCorrect
+                q.options[selectedIndex]?.isCorrect
             ) {
                 score++;
             }
@@ -71,8 +70,16 @@ export default function App() {
     if (!started) {
         return (
             <div style={styles.container}>
-                <h2>📚 Test App</h2>
-                <button style={styles.button} onClick={() => setStarted(true)}>
+                <h1 style={{ marginBottom: 20 }}>📚 Test App</h1>
+
+                <p style={{ marginBottom: 20 }}>
+                    Total Questions: {questions.length}
+                </p>
+
+                <button
+                    style={styles.mainButton}
+                    onClick={() => setStarted(true)}
+                >
                     Start Test
                 </button>
             </div>
@@ -86,102 +93,158 @@ export default function App() {
 
     return (
         <div style={styles.container}>
-            <h4>
-                Question {currentIndex + 1} / {questions.length}
-            </h4>
+            <div style={styles.top}>
+                <span>
+                    {currentIndex + 1} / {questions.length}
+                </span>
 
-            <p style={styles.question}>{currentQuestion.question}</p>
+                <span>✅ {calculateScore()}</span>
+            </div>
+
+            <h2 style={styles.question}>{currentQuestion.question}</h2>
 
             <div>
-                {currentQuestion.options.map((opt, index) => {
-                    let bg = '#f3f3f3';
+                {currentQuestion.options.map((option, index) => {
+                    let background = '#f1f1f1';
+                    let border = '2px solid transparent';
 
                     if (isChecked) {
-                        if (opt.isCorrect)
-                            bg = '#c8f7c5'; // green
-                        else if (index === selectedIndex) bg = '#f7c5c5'; // red
+                        if (option.isCorrect) {
+                            background = '#d4ffd4';
+                            border = '2px solid green';
+                        }
+
+                        if (selectedIndex === index && !option.isCorrect) {
+                            background = '#ffd6d6';
+                            border = '2px solid red';
+                        }
                     }
 
                     return (
                         <label
                             key={index}
-                            style={{ ...styles.option, background: bg }}
+                            style={{
+                                ...styles.option,
+                                background,
+                                border,
+                            }}
                         >
                             <input
                                 type='radio'
-                                name='option'
+                                name={`question-${currentIndex}`}
                                 checked={selectedIndex === index}
                                 onChange={() => handleSelect(index)}
+                                disabled={isChecked}
                             />
-                            {opt.variant}
+
+                            <span>{option.variant}</span>
                         </label>
                     );
                 })}
             </div>
 
             <div style={styles.actions}>
-                <button onClick={prev} disabled={currentIndex === 0}>
+                <button
+                    style={styles.button}
+                    onClick={prev}
+                    disabled={currentIndex === 0}
+                >
                     Prev
                 </button>
 
-                {!isChecked && (
+                {!isChecked ? (
                     <button
+                        style={styles.button}
                         onClick={handleCheck}
                         disabled={selectedIndex === undefined}
                     >
                         Check
                     </button>
+                ) : (
+                    <button
+                        style={styles.button}
+                        onClick={next}
+                        disabled={currentIndex === questions.length - 1}
+                    >
+                        Next
+                    </button>
                 )}
-
-                <button
-                    onClick={next}
-                    disabled={currentIndex === questions.length - 1}
-                >
-                    Next
-                </button>
             </div>
 
-            {currentIndex === questions.length - 1 && (
-                <div style={{ marginTop: 20 }}>
-                    <h3>
-                        Result: {calculateScore()} / {questions.length}
-                    </h3>
-                </div>
-            )}
+            {currentIndex === questions.length - 1 &&
+                checkedAnswers[currentIndex] && (
+                    <div style={styles.result}>
+                        🎯 Result: {calculateScore()} / {questions.length}
+                    </div>
+                )}
         </div>
     );
 }
 
 const styles = {
     container: {
-        maxWidth: 400,
+        maxWidth: 420,
         margin: '0 auto',
         padding: 16,
         fontFamily: 'sans-serif',
     },
-    question: {
-        fontSize: 18,
-        marginBottom: 12,
-    },
-    option: {
-        display: 'block',
-        padding: 10,
-        borderRadius: 8,
-        marginBottom: 8,
-        cursor: 'pointer',
-    },
-    actions: {
-        marginTop: 16,
+
+    top: {
         display: 'flex',
         justifyContent: 'space-between',
-        gap: 8,
+        marginBottom: 20,
+        fontWeight: 'bold',
     },
-    button: {
-        padding: '10px 16px',
-        borderRadius: 8,
-        border: 'none',
-        background: '#333',
-        color: '#fff',
+
+    question: {
+        fontSize: 20,
+        lineHeight: 1.5,
+        marginBottom: 20,
+    },
+
+    option: {
+        display: 'flex',
+        alignItems: 'center',
+        gap: 10,
+        padding: 14,
+        borderRadius: 12,
+        marginBottom: 12,
         cursor: 'pointer',
+    },
+
+    actions: {
+        display: 'flex',
+        justifyContent: 'space-between',
+        gap: 10,
+        marginTop: 20,
+    },
+
+    button: {
+        flex: 1,
+        padding: 12,
+        border: 'none',
+        borderRadius: 10,
+        background: '#111',
+        color: '#fff',
+        fontSize: 16,
+        cursor: 'pointer',
+    },
+
+    mainButton: {
+        width: '100%',
+        padding: 14,
+        border: 'none',
+        borderRadius: 12,
+        background: '#111',
+        color: '#fff',
+        fontSize: 18,
+        cursor: 'pointer',
+    },
+
+    result: {
+        marginTop: 30,
+        textAlign: 'center',
+        fontSize: 24,
+        fontWeight: 'bold',
     },
 };
