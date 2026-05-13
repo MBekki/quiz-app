@@ -1,0 +1,3188 @@
+[
+    {
+        "question": "In which article of the Law of the Republic of Uzbekistan \"On Accounting\" dated April 13, 2016, it is stated that \"Requirements for financial statements prepared according to international standards are defined in international financial reporting standards.\"",
+        "options": [
+            { "variant": "Article 22", "isCorrect": true },
+            { "variant": "Article 23", "isCorrect": false },
+            { "variant": "Article 25", "isCorrect": false },
+            { "variant": "Article 24", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Based on which decree of the President of the Republic of Uzbekistan will the accounting system in our republic be transferred to IFRS?",
+        "options": [
+            { "variant": "February 24, 2020, No. 4611", "isCorrect": true },
+            { "variant": "April 14, 2020, No. 4721", "isCorrect": false },
+            { "variant": "September 18, 2018, No. 3946", "isCorrect": false },
+            { "variant": "February 24, 2021, No. 4611", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Into how many stages can we divide the development of accounting and financial reporting?",
+        "options": [
+            { "variant": "4 Stages", "isCorrect": true },
+            { "variant": "5 stages", "isCorrect": false },
+            { "variant": "6 stages", "isCorrect": false },
+            { "variant": "2 stages", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "There are four main schools of accounting in the world. Which school are these?",
+        "options": [
+            {
+                "variant": "Italy, French, German, Anglo-American",
+                "isCorrect": true
+            },
+            {
+                "variant": "Spanish, French, German, Anglo-American",
+                "isCorrect": false
+            },
+            {
+                "variant": "Italian, French, Portuguese, Anglo-American",
+                "isCorrect": false
+            },
+            {
+                "variant": "Italy, Japan, Germany, Anglo-American",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In what year was the Council of Accounting Principles (ARV) established by AICPA?",
+        "options": [
+            { "variant": "1959", "isCorrect": true },
+            { "variant": "1958", "isCorrect": false },
+            { "variant": "1960", "isCorrect": false },
+            { "variant": "1961", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "How many principles of accounting have been developed by the Council of Accounting Principles (ARV)?",
+        "options": [
+            { "variant": "31", "isCorrect": true },
+            { "variant": "32", "isCorrect": false },
+            { "variant": "33", "isCorrect": false },
+            { "variant": "34", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which Law was adopted in Great Britain in 1948?",
+        "options": [
+            { "variant": "Company Act", "isCorrect": true },
+            { "variant": "\"Accounting\"", "isCorrect": false },
+            { "variant": "\"Expenses\"", "isCorrect": false },
+            { "variant": "\"Tax\"", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "The main idea of this model is that the account is aimed at meeting the information needs of investors and creditors. Which model is this?",
+        "options": [
+            { "variant": "British-American Model", "isCorrect": true },
+            { "variant": "Continental model", "isCorrect": false },
+            { "variant": "South American model", "isCorrect": false },
+            { "variant": "Islamic model", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "In what year was the International Accounting Standards Committee (IASC) established?",
+        "options": [
+            { "variant": "1973", "isCorrect": true },
+            { "variant": "1972", "isCorrect": false },
+            { "variant": "1974", "isCorrect": false },
+            { "variant": "1970", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which countries founded the International Accounting Standards Committee?",
+        "options": [
+            {
+                "variant": "Australia, Canada, France, Germany, Japan, Mexico, Netherlands, United Kingdom, Ireland and United States of America",
+                "isCorrect": true
+            },
+            {
+                "variant": "Australia, China, France, Germany, Japan, Mexico, Netherlands, United Kingdom, Ireland and South Africa",
+                "isCorrect": false
+            },
+            {
+                "variant": "Australia, Canada, France, Germany, Japan, Mexico, Netherlands, United Kingdom, Ireland and Spain",
+                "isCorrect": false
+            },
+            {
+                "variant": "Australia, Canada, France, Germany, Japan, Mexico, Netherlands, United Kingdom, Ireland and Brazil",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In what year was The International Accounting Standards Committee transformed into the International Accounting Standards Board (IFRSB)?",
+        "options": [
+            { "variant": "2001", "isCorrect": true },
+            { "variant": "2002", "isCorrect": false },
+            { "variant": "2003", "isCorrect": false },
+            { "variant": "2004", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What will the European Commission adopt in 2002?",
+        "options": [
+            { "variant": "EU Directive", "isCorrect": true },
+            {
+                "variant": "Council on International Financial Reporting Standards",
+                "isCorrect": false
+            },
+            {
+                "variant": "The International Accounting Standards Committee (IASC)",
+                "isCorrect": false
+            },
+            {
+                "variant": "National Association of Accountants (NAA)",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which standard has been put into practice since January 1, 2018?",
+        "options": [
+            {
+                "variant": "IFRS No. 15 \"Revenue from Contracts\"",
+                "isCorrect": true
+            },
+            { "variant": "IFRS No. 41 \"Agriculture\"", "isCorrect": false },
+            { "variant": "\"Fixed Assets\" No 16", "isCorrect": false },
+            { "variant": "\"Intangible Assets\" No. 38", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which standards were developed on the basis of IFRS and U.S. GAAP?",
+        "options": [
+            {
+                "variant": "IFRS No. 15 \"Revenue from Contracts,\" IFRS No. 16 \"Lease,\" IFRS No. 17 \"Insurance Contracts\"",
+                "isCorrect": true
+            },
+            {
+                "variant": "Intangible Assets No. 38, IFRS No. 16 \"Lease,\" IFRS No. 17 \"Insurance Contracts\"",
+                "isCorrect": false
+            },
+            {
+                "variant": "IFRS No. 15 \"Revenue from Contracts,\" IFRS No. 16 \"Lease,\" Fixed Assets\" No. 16",
+                "isCorrect": false
+            },
+            {
+                "variant": "IFRS No. 15 \"Revenues from Contracts,\" IFRS No. 2 \"Reserves,\" IFRS No. 17 \"Insurance Contracts\"",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Accounting standards are...",
+        "options": [
+            {
+                "variant": "determines the procedure for recognition and valuation of accounting objects, the application of principles and rules, as well as minimum requirements for the content and composition of information disclosed in financial statements",
+                "isCorrect": true
+            },
+            {
+                "variant": "this is a tool for implementing the conceptual foundations (rules) of accounting into practice, representing a system of documents that embodies general ideas regarding the study of accounting objects.",
+                "isCorrect": false
+            },
+            {
+                "variant": "allowing accountants to solve certain aspects of problems within their professional framework in specific situational situations in standards creates an environment for working on improving their professional level, a creative approach to problem-solving, and enhancing their professional competence.",
+                "isCorrect": false
+            },
+            {
+                "variant": "Limiting standards to general issues reduces cases of errors and inconsistencies with standard rules in certain situations, thus preventing their discrediting and further expanding their scope of application.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Financial reporting standards are...",
+        "options": [
+            {
+                "variant": "this is a tool for implementing the conceptual foundations (rules) of accounting into practice, which is a system of documents that embodies general ideas regarding the study of accounting objects",
+                "isCorrect": true
+            },
+            {
+                "variant": "establishes the procedure for recognizing and evaluating accounting objects, the application of principles and rules, and the minimum requirements for the content and composition of information disclosed in financial statements.",
+                "isCorrect": false
+            },
+            {
+                "variant": "allowing accountants to solve certain aspects of problems within their professional framework in specific situational situations in standards creates an environment for working on improving their professional level, a creative approach to problem-solving, and enhancing their professional competence.",
+                "isCorrect": false
+            },
+            {
+                "variant": "Limiting standards to general issues reduces cases of errors and inconsistencies of standard rules with specific situations, thus protecting them from discrediting and further expanding their scope of application.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the International Accounting Standard (IAS) 1 called?",
+        "options": [
+            {
+                "variant": "\"Submission of Financial Statements\"",
+                "isCorrect": true
+            },
+            {
+                "variant": "\"Conceptual framework for the preparation and submission of financial statements\"",
+                "isCorrect": false
+            },
+            { "variant": "\"Financial instruments\"", "isCorrect": false },
+            { "variant": "\"Account Policy and Changes\"", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Where is the headquarters of the International Financial Reporting Standards Board (IASB) located?",
+        "options": [
+            { "variant": "London", "isCorrect": true },
+            { "variant": "Paris", "isCorrect": false },
+            { "variant": "Berlin", "isCorrect": false },
+            { "variant": "New York City", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "In which year did the Committee publish the first international accounting standard \"Accounting Disclosure\"?",
+        "options": [
+            { "variant": "1975", "isCorrect": true },
+            { "variant": "1976", "isCorrect": false },
+            { "variant": "1977", "isCorrect": false },
+            { "variant": "1978", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "To whom is the International Financial Reporting Standards Board (IFRS) subordinate?",
+        "options": [
+            { "variant": "Institute of Guardianship", "isCorrect": true },
+            {
+                "variant": "To the Standards Advisory Council",
+                "isCorrect": false
+            },
+            {
+                "variant": "To the Committee on the Interpretation of International Reports",
+                "isCorrect": false
+            },
+            {
+                "variant": "To the International Financial Reporting Standards Fund",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How many members does the guardianship institute consist of?",
+        "options": [
+            { "variant": "22 members", "isCorrect": true },
+            { "variant": "23 members", "isCorrect": false },
+            { "variant": "24 members", "isCorrect": false },
+            { "variant": "25 members", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "How many members make up the IASB (International Accounting Standards Board)?",
+        "options": [
+            { "variant": "15 members", "isCorrect": true },
+            { "variant": "16 members", "isCorrect": false },
+            { "variant": "17 members", "isCorrect": false },
+            { "variant": "18 members", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "When did the IASC Board establish the International Advisory Group?",
+        "options": [
+            { "variant": "1982", "isCorrect": true },
+            { "variant": "1983", "isCorrect": false },
+            { "variant": "1984", "isCorrect": false },
+            { "variant": "1985", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "In which year did the IASC Board establish the Standing Committee on Interpretation?",
+        "options": [
+            { "variant": "1997", "isCorrect": true },
+            { "variant": "1998", "isCorrect": false },
+            { "variant": "1999", "isCorrect": false },
+            { "variant": "2000", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "According to which standard is the \"Reserves\" IFRS maintained?",
+        "options": [
+            { "variant": "IAS 2", "isCorrect": true },
+            { "variant": "IAS 16", "isCorrect": false },
+            { "variant": "IFRS 2", "isCorrect": false },
+            { "variant": "IFRS 4", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What principles are included in the qualitative description of financial statements in the International Accounting Concept?",
+        "options": [
+            {
+                "variant": "Comprehensibility, Harmony, Materiality, Reliability",
+                "isCorrect": true
+            },
+            {
+                "variant": "Priority of content over form, Neutrality, Completeness, Accumulation basis",
+                "isCorrect": false
+            },
+            {
+                "variant": "Comparability, Consistency, Reliability, Active Enterprise",
+                "isCorrect": false
+            },
+            {
+                "variant": "Timeliness, Fairness, Objectivity, Consistency",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to IFRS, how many elements are there in the financial statements?",
+        "options": [
+            { "variant": "two", "isCorrect": true },
+            { "variant": "to three", "isCorrect": false },
+            { "variant": "to four", "isCorrect": false },
+            { "variant": "to five", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Determine the composition of the elements reflecting the financial position.",
+        "options": [
+            { "variant": "Assets, Liabilities, Capital", "isCorrect": true },
+            { "variant": "Assets, liabilities, income", "isCorrect": false },
+            { "variant": "Expense, liabilities, capital", "isCorrect": false },
+            { "variant": "Assets, income, expense", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which principle includes the primacy of content over form?",
+        "options": [
+            { "variant": "Reliability", "isCorrect": true },
+            { "variant": "Clarity", "isCorrect": false },
+            {
+                "variant": "Impartial and objective reflection",
+                "isCorrect": false
+            },
+            { "variant": "Comparability", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Determine the composition of the elements reflecting the financial results.",
+        "options": [
+            { "variant": "Income, Expense", "isCorrect": true },
+            { "variant": "Income, assets", "isCorrect": false },
+            { "variant": "Expense, liabilities", "isCorrect": false },
+            { "variant": "Assets, expense", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Assets are...",
+        "options": [
+            {
+                "variant": "resources controlled by the enterprise as a result of past events, the use of which will bring economic benefits to the enterprise in the future",
+                "isCorrect": true
+            },
+            {
+                "variant": "real obligations arising as a result of past events in the enterprise's activities, the termination of which leads to the outflow of the enterprise's resources, embodying economic benefits.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the share of the company's assets remaining after deducting all liabilities.",
+                "isCorrect": false
+            },
+            {
+                "variant": "an increase in economic benefits that occurs in the form of the inflow of assets and other increases or decreases in liabilities, reflected in the increase in capital during the reporting period, not related to the contribution of the company's owners.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Obligations are...",
+        "options": [
+            {
+                "variant": "real obligations arising as a result of past events in the enterprise's activities, the termination of which leads to the outflow of the enterprise's resources, embodying economic benefits",
+                "isCorrect": true
+            },
+            {
+                "variant": "resources controlled by the enterprise as a result of past events, the use of which will bring economic benefits to the enterprise in the future.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the share of the company's assets remaining after deducting all liabilities.",
+                "isCorrect": false
+            },
+            {
+                "variant": "an increase in economic benefits that occurs in the form of the inflow of assets and other increases or decreases in liabilities, reflected in the increase in capital during the reporting period, not related to the contribution of the company's owners.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Determine the composition of short-term assets according to international standards.",
+        "options": [
+            {
+                "variant": "Reserves, Trade and Accounts Receivable, Short-Term Investments, Cash and Cash Equivalents",
+                "isCorrect": true
+            },
+            {
+                "variant": "Fixed assets, Trade and accounts receivable, Short-term investments, Cash and cash equivalents",
+                "isCorrect": false
+            },
+            {
+                "variant": "Reserves, Trade and accounts receivable, Short-term liabilities, Cash and cash equivalents",
+                "isCorrect": false
+            },
+            {
+                "variant": "Reserves, Capital, Short-term investments, Cash and cash equivalents",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Determine the composition of long-term assets according to international standards.",
+        "options": [
+            {
+                "variant": "Long-term tangible assets, Long-term intangible assets, Long-term investments",
+                "isCorrect": true
+            },
+            {
+                "variant": "Long-term tangible assets, Long-term liabilities, Long-term investments",
+                "isCorrect": false
+            },
+            {
+                "variant": "Long-term tangible assets, Long-term intangible assets, Capital",
+                "isCorrect": false
+            },
+            {
+                "variant": "Long-term loans, Long-term intangible assets, Long-term investments",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Into how many categories is a company's cash flow divided?",
+        "options": [
+            { "variant": "3", "isCorrect": true },
+            { "variant": "4", "isCorrect": false },
+            { "variant": "5", "isCorrect": false },
+            { "variant": "2", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Accounting policy is...",
+        "options": [
+            {
+                "variant": "is a document consisting of a set of specific principles, foundations, agreements, rules, and practices adopted by the enterprise in the preparation and submission of financial statements",
+                "isCorrect": true
+            },
+            {
+                "variant": "consistent application of the same accounting policy from one period to another without change, which increases the usefulness of financial statements by reducing financial analysis and ensuring good data comparability.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the amount of current consumption of assets arising from the adjustment of the carrying amount of assets and liabilities or the assessment of the current state of assets and liabilities and the expected future benefits and liabilities associated with them.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the application of a new accounting policy to transactions, other events, and conditions in such a way that this accounting policy is always applied.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Capital is...",
+        "options": [
+            {
+                "variant": "is the share of the company's assets remaining after deducting all liabilities",
+                "isCorrect": true
+            },
+            {
+                "variant": "resources controlled by the enterprise as a result of past events, the use of which will bring economic benefits to the enterprise in the future.",
+                "isCorrect": false
+            },
+            {
+                "variant": "real obligations arising from past events in the enterprise's activities, the termination of which leads to the outflow of the enterprise's resources, which embody economic benefits.",
+                "isCorrect": false
+            },
+            {
+                "variant": "an increase in economic benefits that occurs in the form of the inflow of assets and other increases or decreases in liabilities, reflected in the increase in capital, not related to the contribution of the company's owners during the reporting period.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to the account policy, what do you understand by retrospective application?",
+        "options": [
+            {
+                "variant": "applying a new account policy to transactions, other events, and conditions in such a way that this account policy is always applicable",
+                "isCorrect": true
+            },
+            {
+                "variant": "recognition, valuation, and correction of disclosures of the amounts of financial reporting elements, in which errors of previous periods were not allowed once.",
+                "isCorrect": false
+            },
+            {
+                "variant": "it is practically impossible to apply any requirement when the organization, despite striving to the best of its ability, cannot apply it.",
+                "isCorrect": false
+            },
+            {
+                "variant": "a document consisting of a set of specific principles, foundations, agreements, rules, and practices adopted by an enterprise in the preparation and submission of financial statements.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Revenue is...",
+        "options": [
+            {
+                "variant": "increase in economic benefits in the form of receipt of assets and other increases or decreases in liabilities, reflected in the increase in capital during the reporting period, not related to the contribution of the company's owners",
+                "isCorrect": true
+            },
+            {
+                "variant": "resources controlled by the enterprise as a result of past events, the use of which will bring economic benefits to the enterprise in the future.",
+                "isCorrect": false
+            },
+            {
+                "variant": "are considered actual obligations arising from past events in the enterprise's activities, the termination of which leads to the outflow of the enterprise's resources, which embody economic benefits.",
+                "isCorrect": false
+            },
+            {
+                "variant": "a decrease in economic benefits occurring in the form of disposal of assets and other depreciation or an increase in liabilities, reflected in a decrease in capital during the reporting period, not related to compensation payments to the company's owners.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to IAS 21 \"Influence of Exchange Rate Changes,\" the exchange rate difference is...",
+        "options": [
+            {
+                "variant": "the difference resulting from the conversion of the same unit from one currency to another currency at the exchange rate of another currency",
+                "isCorrect": true
+            },
+            {
+                "variant": "the currency that the company primarily uses in the economic space in which it operates.",
+                "isCorrect": false
+            },
+            {
+                "variant": "currency in which the report is submitted",
+                "isCorrect": false
+            },
+            {
+                "variant": "contribution of the reporting enterprise to the net assets of the foreign enterprise",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Expenses are...",
+        "options": [
+            {
+                "variant": "is a decrease in economic benefits in the form of asset disposal and other depreciation or an increase in liabilities, which is reflected in the decrease in capital during the reporting period, not related to compensation payments to the company's owners.",
+                "isCorrect": true
+            },
+            {
+                "variant": "resources controlled by the enterprise as a result of past events, the use of which will bring economic benefits to the enterprise in the future.",
+                "isCorrect": false
+            },
+            {
+                "variant": "are considered real obligations arising from past events in the enterprise's activities, the termination of which leads to the outflow of the enterprise's resources, which embody economic benefits.",
+                "isCorrect": false
+            },
+            {
+                "variant": "an increase in economic benefits that occurs in the form of the inflow of assets and other increases or decreases in liabilities, reflected in the increase in capital during the reporting period, not related to the contribution of the company's owners.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to the international standard, how many stages does the revenue recognition model consist of?",
+        "options": [
+            { "variant": "from five stages", "isCorrect": true },
+            { "variant": "from six stages", "isCorrect": false },
+            { "variant": "from four stages", "isCorrect": false },
+            { "variant": "in two stages", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "This is royalty...",
+        "options": [
+            {
+                "variant": "company's long-term assets, such as patents, trademarks, copyrights, and computer software usage fees",
+                "isCorrect": true
+            },
+            {
+                "variant": "payment for the use of funds, their equivalents, or an amount payable to the company",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the distribution of equity instruments by their owners in proportion to their share in a specific type of capital.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the amount provided to buyers for quick payment.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What accounting entry is issued when purchasing goods from suppliers?",
+        "options": [
+            {
+                "variant": "Dt Purchase account Kt Payable accounts",
+                "isCorrect": true
+            },
+            {
+                "variant": "Dt Purchase account Kt Purchase discount account",
+                "isCorrect": false
+            },
+            {
+                "variant": "Dt Purchase account Kt Purchase refund and discount provided",
+                "isCorrect": false
+            },
+            { "variant": "Dt Purchase account Kt Cash", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "According to which standard is IFRS \"Non-current Assets Intended for Sale and Completed Activities\" maintained?",
+        "options": [
+            { "variant": "IFRS No. 5", "isCorrect": true },
+            { "variant": "IFRS No 6", "isCorrect": false },
+            { "variant": "IFRS No 2", "isCorrect": false },
+            { "variant": "IFRS No 7", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Depression is...",
+        "options": [
+            {
+                "variant": "the systematic decrease in the depreciation value of assets during useful life",
+                "isCorrect": true
+            },
+            {
+                "variant": "the residual value is an amount for the acquisition of disposed assets that represents actual costs or other amounts instead of actual costs reflected in the financial statements",
+                "isCorrect": false
+            },
+            {
+                "variant": "the fair value of cash or cash equivalents or other compensation paid for the acquisition of assets at the time of their acquisition.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an asset recognized in the balance sheet after deducting the amount of accumulated depreciation and impairment of assets.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What accounting entry is made for fixed assets for the amount of accrued annual depreciation?",
+        "options": [
+            {
+                "variant": "Dt Depression expenses Kt Accumulated Depression",
+                "isCorrect": true
+            },
+            {
+                "variant": "Dt Fixed assets Kt Accumulated depreciation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Dt Accumulated Depreciation Kt Fixed Assets",
+                "isCorrect": false
+            },
+            {
+                "variant": "Dt Accumulated Depreciation Kt Depreciation Expenses",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How many methods are there for calculating depreciation on fixed assets?",
+        "options": [
+            { "variant": "4", "isCorrect": true },
+            { "variant": "3", "isCorrect": false },
+            { "variant": "2", "isCorrect": false },
+            { "variant": "5", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What are intangible assets?",
+        "options": [
+            {
+                "variant": "is an identified non-monetary (not monetary), non-physical asset held for production or provision of goods and services, lease to others, or use for administrative purposes",
+                "isCorrect": true
+            },
+            {
+                "variant": "the amount of an asset recognized in the statement of financial position after deducting any accumulated depreciation and any accumulated loss from impairment of such assets",
+                "isCorrect": false
+            },
+            {
+                "variant": "the application of research results or other knowledge in planning or designing the production of a new or significantly improved material, device, product, process, system, or service before commercial production or use begins.",
+                "isCorrect": false
+            },
+            {
+                "variant": "original planned research conducted to obtain new scientific and technical knowledge.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In what cases is an intangible asset recognized?",
+        "options": [
+            {
+                "variant": "When there is a possibility that the enterprise will receive future economic benefits from the asset",
+                "isCorrect": true
+            },
+            { "variant": "When it can be sold", "isCorrect": false },
+            {
+                "variant": "The cost of the asset cannot be reliably estimated",
+                "isCorrect": false
+            },
+            {
+                "variant": "When depreciation cannot be calculated",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What do you understand by depreciation value?",
+        "options": [
+            {
+                "variant": "represented in the financial statements as actual expenses or other amount instead of actual expenses for the acquisition of assets with residual value issued",
+                "isCorrect": true
+            },
+            {
+                "variant": "depreciation is the systematic decrease in the value of assets during their useful life.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the fair value of cash or cash equivalents or other compensation paid for the acquisition of assets at the time of their acquisition",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an asset recognized in the balance sheet after deducting the accumulated depreciation and impairment of assets.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to which standard is IFRS \"Fixed Assets\" maintained?",
+        "options": [
+            { "variant": "IFRS 16", "isCorrect": true },
+            { "variant": "IAS 38", "isCorrect": false },
+            { "variant": "IFRS No. 2", "isCorrect": false },
+            { "variant": "IFRS 8", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What accounting entry is made for the amount of annual depreciation for leased property (intangible asset)?",
+        "options": [
+            {
+                "variant": "Dt Rental expenses Kt Leased property",
+                "isCorrect": true
+            },
+            {
+                "variant": "Dt Intangible assets Ct Leased property",
+                "isCorrect": false
+            },
+            {
+                "variant": "Dt Lease payments Ct Leased property",
+                "isCorrect": false
+            },
+            {
+                "variant": "Dt Leased property Kt Lease payments",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is meant by developments?",
+        "options": [
+            {
+                "variant": "the application of research results or other knowledge in planning or designing the production of a new or significantly improved material, device, product, process, system, or service prior to commercial production or use",
+                "isCorrect": true
+            },
+            {
+                "variant": "the amount of an asset recognized in the statement of financial position after deducting any accumulated depreciation and any accumulated loss from impairment of such assets.",
+                "isCorrect": false
+            },
+            {
+                "variant": "this is an identified non-monetary (not monetary), non-physical asset held for production or provision of goods and services, leasing to others, or use for administrative purposes",
+                "isCorrect": false
+            },
+            {
+                "variant": "original planned research conducted to obtain new scientific and technical knowledge.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to which standard is \"Asset impairment\" maintained?",
+        "options": [
+            { "variant": "IAS No. 36", "isCorrect": true },
+            { "variant": "IAS No. 37", "isCorrect": false },
+            { "variant": "IAS 40", "isCorrect": false },
+            { "variant": "41 IAS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Usage Value is...",
+        "options": [
+            {
+                "variant": "the discounted value of predetermined future cash expected from continuing to use the asset and disposing of it at the end of its useful life",
+                "isCorrect": true
+            },
+            {
+                "variant": "the value that is higher than the fair value after deducting selling expenses or the value of use is the value.",
+                "isCorrect": false
+            },
+            {
+                "variant": "revenue after deducting the costs of disposal of assets or generating units as a result of transactions between independent, well-informed, and willing parties",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the excess of the carrying amount of assets or generating units over the recoverable amount.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is IFRS 1 called?",
+        "options": [
+            { "variant": "Present Financial Statements", "isCorrect": true },
+            { "variant": "Statement of Cash Flows", "isCorrect": false },
+            {
+                "variant": "Accounting policy, changes and errors in accounting estimates",
+                "isCorrect": false
+            },
+            { "variant": "Events after reporting date", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 7 called?",
+        "options": [
+            { "variant": "Statement of Cash Flows", "isCorrect": true },
+            {
+                "variant": "Presentation of financial statements",
+                "isCorrect": false
+            },
+            {
+                "variant": "Accounting policy, changes and errors in accounting estimates",
+                "isCorrect": false
+            },
+            { "variant": "Events after reporting date", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 8 called?",
+        "options": [
+            {
+                "variant": "Account policies, changes and errors in account estimates",
+                "isCorrect": true
+            },
+            { "variant": "Statement of Cash Flows", "isCorrect": false },
+            {
+                "variant": "Presentation of financial statements",
+                "isCorrect": false
+            },
+            { "variant": "Events after reporting date", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 41 called?",
+        "options": [
+            { "variant": "Agriculture", "isCorrect": true },
+            { "variant": "Expenses on loans", "isCorrect": false },
+            {
+                "variant": "Financial instruments: recognition and valuation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Consolidated financial statements",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In accordance with which IFRS is fair value measurement carried out?",
+        "options": [
+            { "variant": "IFRS 13", "isCorrect": true },
+            { "variant": "IFRS 2", "isCorrect": false },
+            { "variant": "IFRS 4", "isCorrect": false },
+            { "variant": "IFRS 5", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "According to which number of IFRSs is the impact of exchange rate changes accounted for?",
+        "options": [
+            { "variant": "IAS 21", "isCorrect": true },
+            { "variant": "22 IFRS", "isCorrect": false },
+            { "variant": "2 IFRS", "isCorrect": false },
+            { "variant": "38 IFRS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "In accordance with which IFRS are non-current assets and completed activities intended for sale accounted for?",
+        "options": [
+            { "variant": "IFRS 5", "isCorrect": true },
+            { "variant": "IFRS 6", "isCorrect": false },
+            { "variant": "IFRS 7", "isCorrect": false },
+            { "variant": "IFRS 8", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 2 called?",
+        "options": [
+            { "variant": "Reserves", "isCorrect": true },
+            {
+                "variant": "Property, buildings, machinery and equipment",
+                "isCorrect": false
+            },
+            { "variant": "Investment real estate", "isCorrect": false },
+            { "variant": "Intangible assets", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 16 called?",
+        "options": [
+            {
+                "variant": "Property, building, machinery and equipment",
+                "isCorrect": true
+            },
+            { "variant": "Reserves", "isCorrect": false },
+            { "variant": "Investment real estate", "isCorrect": false },
+            { "variant": "Intangible assets", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 40 called?",
+        "options": [
+            { "variant": "Investment Real Estate", "isCorrect": true },
+            {
+                "variant": "Property, buildings, machinery and equipment",
+                "isCorrect": false
+            },
+            { "variant": "Reserves", "isCorrect": false },
+            { "variant": "Intangible assets", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 38 called?",
+        "options": [
+            { "variant": "Intangible assets", "isCorrect": true },
+            {
+                "variant": "Property, buildings, machinery and equipment",
+                "isCorrect": false
+            },
+            { "variant": "Investment real estate", "isCorrect": false },
+            { "variant": "Reserves", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is IFRS 36 called?",
+        "options": [
+            { "variant": "Impairment of assets", "isCorrect": true },
+            { "variant": "Income tax", "isCorrect": false },
+            {
+                "variant": "Reserves, contingent liabilities and contingent assets",
+                "isCorrect": false
+            },
+            { "variant": "Employee motivation", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the second stage of the financial accounting and reporting process called?",
+        "options": [
+            { "variant": "Data Processing", "isCorrect": true },
+            { "variant": "Data measurement", "isCorrect": false },
+            { "variant": "Compile reports", "isCorrect": false },
+            {
+                "variant": "Preparation for the upcoming reporting period",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the third stage of the financial accounting and reporting process called?",
+        "options": [
+            { "variant": "Reporting", "isCorrect": true },
+            { "variant": "Data measurement", "isCorrect": false },
+            { "variant": "Data processing", "isCorrect": false },
+            {
+                "variant": "Preparation for the upcoming reporting period",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the fourth stage of the financial accounting and reporting process called?",
+        "options": [
+            {
+                "variant": "Preparation for the upcoming reporting period",
+                "isCorrect": true
+            },
+            { "variant": "Data measurement", "isCorrect": false },
+            { "variant": "Compile reports", "isCorrect": false },
+            { "variant": "Data processing", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Identify the correctly listed elements in the conceptual framework for preparing and submitting financial statements when determining the financial position.",
+        "options": [
+            {
+                "variant": "Assets, Liabilities, Equity, Reserves, Income, Expenses, Financial Results (Profit or Loss).",
+                "isCorrect": true
+            },
+            {
+                "variant": "Assets, Liabilities, Reserves, Income, Expenses, Financial Results (Profit or Loss)",
+                "isCorrect": false
+            },
+            {
+                "variant": "Assets, Liabilities, Equity, Income, Expenses, Financial results (profit or loss)",
+                "isCorrect": false
+            },
+            {
+                "variant": "Assets, Equity, Reserves, Income, Expenses, Financial results (profit or loss)",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "\"The subject of financial accounting and reporting...\"",
+        "options": [
+            {
+                "variant": "refers to the objects it studies",
+                "isCorrect": true
+            },
+            {
+                "variant": "refers to the subjects it studies",
+                "isCorrect": false
+            },
+            {
+                "variant": "refers to the methods he learns",
+                "isCorrect": false
+            },
+            {
+                "variant": "refers to the elements it studies",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In which years did IASC include all professional organizations of accountants and auditors that are members of the International Federation of Accountants Committee (IFAS)?",
+        "options": [
+            { "variant": "From 1983 to 2001", "isCorrect": true },
+            { "variant": "From 1983 to 2002", "isCorrect": false },
+            { "variant": "1984 - 2001", "isCorrect": false },
+            { "variant": "From 1984 to 2002", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "How many members make up the IASB (International Accounting Standards Board)?",
+        "options": [
+            { "variant": "15", "isCorrect": true },
+            { "variant": "10", "isCorrect": false },
+            { "variant": "14", "isCorrect": false },
+            { "variant": "20", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "In what year did the IASC Board establish the International Advisory Group?",
+        "options": [
+            { "variant": "1982", "isCorrect": true },
+            { "variant": "1983", "isCorrect": false },
+            { "variant": "1985", "isCorrect": false },
+            { "variant": "1984", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What was the name of the International Advisory Group changed from 2002?",
+        "options": [
+            { "variant": "To the Standards Advisory Board", "isCorrect": true },
+            {
+                "variant": "To the Standards Supervisory Board",
+                "isCorrect": false
+            },
+            {
+                "variant": "To the Standards Board of Trustees",
+                "isCorrect": false
+            },
+            {
+                "variant": "To the Guardianship Institute for Standards",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How many members are on the Standards Advisory Board?",
+        "options": [
+            { "variant": "48 people", "isCorrect": true },
+            { "variant": "40", "isCorrect": false },
+            { "variant": "45", "isCorrect": false },
+            { "variant": "46", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "For how many years are members appointed to the IFRS Advisory Council?",
+        "options": [
+            { "variant": "for a period of 3 years", "isCorrect": true },
+            { "variant": "4 years", "isCorrect": false },
+            { "variant": "for a period of 5 years", "isCorrect": false },
+            { "variant": "for 10 years", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "How many steps of convergence to IFRS are recognized in the literature on the study of IFRS?",
+        "options": [
+            { "variant": "five", "isCorrect": true },
+            { "variant": "four", "isCorrect": false },
+            { "variant": "three", "isCorrect": false },
+            { "variant": "six", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the first step towards IFRS called?",
+        "options": [
+            { "variant": "Official translation of IFRS", "isCorrect": true },
+            {
+                "variant": "Amendment of national legislation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Membership in international organizations",
+                "isCorrect": false
+            },
+            { "variant": "Training of specialists in IFRS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the name of the second step towards IFRS?",
+        "options": [
+            { "variant": "Changing National Legislation", "isCorrect": true },
+            { "variant": "Official translation of IFRS", "isCorrect": false },
+            {
+                "variant": "Membership in international organizations",
+                "isCorrect": false
+            },
+            { "variant": "Training of specialists in IFRS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the third step of approaching IFRS called?",
+        "options": [
+            {
+                "variant": "Membership in international organizations",
+                "isCorrect": true
+            },
+            {
+                "variant": "Amendment of national legislation",
+                "isCorrect": false
+            },
+            { "variant": "Official translation of IFRS", "isCorrect": false },
+            { "variant": "Training of specialists in IFRS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the fourth step of approaching IFRS called?",
+        "options": [
+            { "variant": "Training of specialists in IFRS", "isCorrect": true },
+            {
+                "variant": "Amendment of national legislation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Membership in international organizations",
+                "isCorrect": false
+            },
+            { "variant": "Official translation of IFRS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the fifth step of approaching IFRS called?",
+        "options": [
+            { "variant": "Monitor compliance with IFRS", "isCorrect": true },
+            {
+                "variant": "Amendment of national legislation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Membership in international organizations",
+                "isCorrect": false
+            },
+            { "variant": "Training of specialists in IFRS", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "International financial reporting...",
+        "options": [
+            {
+                "variant": "refers to financial statements prepared in accordance with IFRS or US GAAP standards",
+                "isCorrect": true
+            },
+            {
+                "variant": "Financial statements prepared in accordance with IFRS standards",
+                "isCorrect": false
+            },
+            {
+                "variant": "Financial statements prepared in accordance with US GAAP standards",
+                "isCorrect": false
+            },
+            {
+                "variant": "Financial statements prepared in accordance with IFRS or ISA",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Financial statements for the coverage period...",
+        "options": [
+            {
+                "variant": "Annual financial statements; interim (quarterly) financial statements.",
+                "isCorrect": true
+            },
+            {
+                "variant": "Annual financial statements; monthly financial statements.",
+                "isCorrect": false
+            },
+            {
+                "variant": "Monthly financial statements; interim (quarterly) financial statements.",
+                "isCorrect": false
+            },
+            { "variant": "Annual financial statements", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is included in short-term assets?",
+        "options": [
+            { "variant": "Trade and Accounts Receivable", "isCorrect": true },
+            { "variant": "Tangible assets", "isCorrect": false },
+            { "variant": "Intangible assets", "isCorrect": false },
+            { "variant": "Long-term investments", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which of the following is not a short-term asset?",
+        "options": [
+            { "variant": "Cash and cash equivalents", "isCorrect": false },
+            { "variant": "Tangible assets", "isCorrect": true },
+            { "variant": "Intangible assets", "isCorrect": false },
+            { "variant": "Long-term investments", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What are short-term assets?",
+        "options": [
+            {
+                "variant": "is intended for sale or intended for sale or consumption under normal operating cycle conditions of the organization",
+                "isCorrect": true
+            },
+            {
+                "variant": "it is intended to be disconnected within the organization's usual operating cycle.",
+                "isCorrect": false
+            },
+            {
+                "variant": "they will circulate for a period exceeding 12 months from the reporting date",
+                "isCorrect": false
+            },
+            {
+                "variant": "it is aimed at payment for twelve months after the reporting period",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What are short-term obligations?",
+        "options": [
+            {
+                "variant": "it is intended for payment for twelve months after the reporting period",
+                "isCorrect": true
+            },
+            {
+                "variant": "its implementation is envisaged within twelve months after the reporting date.",
+                "isCorrect": false
+            },
+            {
+                "variant": "it is intended for sale or intended for consumption under normal operating conditions of the organization.",
+                "isCorrect": false
+            },
+            {
+                "variant": "it consists of cash and cash equivalents.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What are the obligations?",
+        "options": [
+            {
+                "variant": "Trade and Other Accounts Payable",
+                "isCorrect": true
+            },
+            { "variant": "Tangible assets", "isCorrect": false },
+            { "variant": "Intangible assets", "isCorrect": false },
+            { "variant": "Long-term investments", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which of the following is not an obligation?",
+        "options": [
+            { "variant": "Tangible Assets", "isCorrect": true },
+            {
+                "variant": "Trade and other accounts payable",
+                "isCorrect": false
+            },
+            { "variant": "Tax liabilities", "isCorrect": false },
+            { "variant": "Assessed liabilities", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is included in capital?",
+        "options": [
+            { "variant": "Emission Capital", "isCorrect": true },
+            { "variant": "Tax liabilities", "isCorrect": false },
+            { "variant": "Assessed liabilities", "isCorrect": false },
+            { "variant": "Tangible assets", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which of the following does not constitute capital?",
+        "options": [
+            { "variant": "Extension Assets", "isCorrect": true },
+            { "variant": "Equity capital", "isCorrect": false },
+            { "variant": "Retained earnings", "isCorrect": false },
+            { "variant": "Equity capital", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which report is based on changes in the balance sheet and profit and loss statements?",
+        "options": [
+            { "variant": "Cash flow Report", "isCorrect": true },
+            { "variant": "Report on equity", "isCorrect": false },
+            { "variant": "Profit and Loss Report", "isCorrect": false },
+            { "variant": "Statement of Financial Position", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "To which type of activity do cash receipts from the sale of property (land), buildings, machinery and equipment, intangible assets, and other long-term assets relate?",
+        "options": [
+            {
+                "variant": "from investment activity to cash flow",
+                "isCorrect": true
+            },
+            {
+                "variant": "from operating activities to the movement of funds",
+                "isCorrect": false
+            },
+            {
+                "variant": "from financial activity to the movement of funds",
+                "isCorrect": false
+            },
+            { "variant": "for intellectual activity", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Give an example of non-monetary income and expense items when determining net cash flow.",
+        "options": [
+            {
+                "variant": "Depreciation Loss of Fixed Assets",
+                "isCorrect": true
+            },
+            {
+                "variant": "Profit (loss) from the sale of fixed assets",
+                "isCorrect": false
+            },
+            { "variant": "Interest payable", "isCorrect": false },
+            {
+                "variant": "Trade accounts receivable and payable",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The organization is obliged to change the accounting policy when...",
+        "options": [
+            {
+                "variant": "Required in some Standard or Advanced Changes",
+                "isCorrect": true
+            },
+            {
+                "variant": "If the head of the organization changes",
+                "isCorrect": false
+            },
+            { "variant": "When goods are sold", "isCorrect": false },
+            { "variant": "If goods are purchased", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "According to IFRS, the following actions are not considered a change in accounting policy?",
+        "options": [
+            {
+                "variant": "Application of accounting policies to events and transactions that are fundamentally different in content from previously existing events and transactions",
+                "isCorrect": true
+            },
+            {
+                "variant": "Transition from FIFO valuation to weighted average value valuation of inventories",
+                "isCorrect": false
+            },
+            {
+                "variant": "change in the investment property valuation base - transition from the actual cost accounting method to the fair value accounting method.",
+                "isCorrect": false
+            },
+            {
+                "variant": "Account policy can't be changed at all",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In accordance with IFRS, the following actions are considered changes in accounting policy?",
+        "options": [
+            {
+                "variant": "Transition from FIFO valuation to weighted average value valuation of inventories",
+                "isCorrect": true
+            },
+            {
+                "variant": "Application of accounting policies to events and transactions that are completely different in content from previously existing events and transactions",
+                "isCorrect": false
+            },
+            {
+                "variant": "a new accounting policy applied to events and transactions that did not exist before or are insignificant",
+                "isCorrect": false
+            },
+            {
+                "variant": "Account policy can't be changed at all",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How many aspects of companies' activities related to foreign currency should be highlighted?",
+        "options": [
+            { "variant": "two", "isCorrect": true },
+            { "variant": "three", "isCorrect": false },
+            { "variant": "four", "isCorrect": false },
+            { "variant": "one", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Foreign currency is...",
+        "options": [
+            {
+                "variant": "any currency that differs from the functional currency of the organization",
+                "isCorrect": true
+            },
+            {
+                "variant": "currency in which the report is submitted",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the difference arising from the conversion of the same unit from one currency to another currency at the exchange rate of another currency.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the reporting company's share in the net assets of a foreign company.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Net investment in a foreign enterprise is...",
+        "options": [
+            {
+                "variant": "share of the reporting enterprise in the net assets of the foreign enterprise",
+                "isCorrect": true
+            },
+            {
+                "variant": "currency in which the report is submitted",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the difference arising from the conversion of the same unit from one currency to another at the exchange rate of another currency.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the reporting company's share in the net assets of a foreign company.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The exchange rate difference is...",
+        "options": [
+            {
+                "variant": "the difference resulting from the conversion of the same unit from one currency to another currency at the exchange rate of another currency",
+                "isCorrect": true
+            },
+            {
+                "variant": "currency in which the report is submitted",
+                "isCorrect": false
+            },
+            {
+                "variant": "any currency that differs from the functional currency of the organization",
+                "isCorrect": false
+            },
+            {
+                "variant": "the reporting company's share in the net assets of a foreign company.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "This is the reporting currency...",
+        "options": [
+            { "variant": "reporting currency", "isCorrect": true },
+            {
+                "variant": "is the difference arising from the conversion of the same unit from one currency to another currency at the exchange rate of another currency.",
+                "isCorrect": false
+            },
+            {
+                "variant": "Any currency that differs from the functional currency of the organization",
+                "isCorrect": false
+            },
+            {
+                "variant": "contribution of the reporting enterprise to the net assets of the foreign enterprise",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "One of the important features of IFRS 21 is the division of all balance sheet items into what items is it divided into?",
+        "options": [
+            {
+                "variant": "to monetary and non-monetary items",
+                "isCorrect": true
+            },
+            { "variant": "to monetary items", "isCorrect": false },
+            { "variant": "to non-monetary items", "isCorrect": false },
+            {
+                "variant": "money is not divided into items.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How many types of exchange rate differences are there?",
+        "options": [
+            { "variant": "two", "isCorrect": true },
+            { "variant": "one", "isCorrect": false },
+            { "variant": "three", "isCorrect": false },
+            { "variant": "four", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "The reporting company is...",
+        "options": [
+            {
+                "variant": "a company that has a foreign subsidiary, branch, associate, or joint venture",
+                "isCorrect": true
+            },
+            {
+                "variant": "subsidiary, associate, joint activity of the reporting organization",
+                "isCorrect": false
+            },
+            {
+                "variant": "an organization that includes the following transactions requiring settlements in foreign currency",
+                "isCorrect": false
+            },
+            { "variant": "head enterprise", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Is IAS 21 dedicated to two issues?",
+        "options": [
+            {
+                "variant": "recalculate the entire company's report and recalculate the currency of individual transactions and recalculate the report during the consolidation process",
+                "isCorrect": true
+            },
+            {
+                "variant": "recalculate the currency of individual transactions and recalculate the report during the consolidation process",
+                "isCorrect": false
+            },
+            {
+                "variant": "recalculate an entire company's report",
+                "isCorrect": false
+            },
+            {
+                "variant": "recalculation of the entire company's report and recalculation of the currency of individual transactions",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How is the net purchase cost determined according to international standards?",
+        "options": [
+            {
+                "variant": "Net purchase cost= Net purchase + shipping",
+                "isCorrect": true
+            },
+            {
+                "variant": "Net cost of purchase = Purchase - (Purchase discount + repurchases and amounts received)",
+                "isCorrect": false
+            },
+            {
+                "variant": "Net purchase cost = Net purchase + shipping",
+                "isCorrect": false
+            },
+            {
+                "variant": "Net purchase cost = Initial inventories + net purchase cost - final inventories",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the purpose of IAS 2?",
+        "options": [
+            {
+                "variant": "is the procedure for accounting for inventories",
+                "isCorrect": true
+            },
+            {
+                "variant": "determining the procedure for accounting for assets",
+                "isCorrect": false
+            },
+            {
+                "variant": "determining the procedure for accounting for obligations",
+                "isCorrect": false
+            },
+            {
+                "variant": "determining the procedure for accounting for capital",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "IFRS No. 2 does not apply to the following reserves?",
+        "options": [
+            {
+                "variant": "work in progress under the contract",
+                "isCorrect": true
+            },
+            {
+                "variant": "purchase of raw materials and supplies for further processing",
+                "isCorrect": false
+            },
+            {
+                "variant": "assessment of the cost of semi-finished products and finished products",
+                "isCorrect": false
+            },
+            {
+                "variant": "assessment of the cost of work in progress, including the cost of raw materials and supplies used.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "IFRS No. 2 regulates the following operations?",
+        "options": [
+            {
+                "variant": "purchase of raw materials and supplies for further processing",
+                "isCorrect": true
+            },
+            { "variant": "financial instruments", "isCorrect": false },
+            {
+                "variant": "biological assets related to agricultural activities",
+                "isCorrect": false
+            },
+            {
+                "variant": "work in progress under the contract",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How is the cost of inventories determined?",
+        "options": [
+            {
+                "variant": "inventory cost = inventory purchase cost + inventory processing cost + other overheads",
+                "isCorrect": true
+            },
+            {
+                "variant": "inventory cost = inventory purchase cost + inventory processing cost - other overheads",
+                "isCorrect": false
+            },
+            {
+                "variant": "inventory cost = inventory purchase cost - inventory processing cost + other overheads",
+                "isCorrect": false
+            },
+            {
+                "variant": "inventory cost = inventory purchase cost - inventory processing cost",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which of the following items are not included in the inventory cost?",
+        "options": [
+            {
+                "variant": "excessive losses of raw materials, labor input, or other production costs",
+                "isCorrect": true
+            },
+            { "variant": "direct wages", "isCorrect": false },
+            { "variant": "overhead production costs", "isCorrect": false },
+            { "variant": "transportation costs", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which of the following items are included in the cost of inventories?",
+        "options": [
+            { "variant": "transportation costs", "isCorrect": true },
+            {
+                "variant": "storage costs, if they are not required in the production process during the transition to the next stage of production",
+                "isCorrect": false
+            },
+            { "variant": "Administrative overhead costs", "isCorrect": false },
+            {
+                "variant": "Excessive losses of raw materials, labor, or other production costs",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In how many stages is the actual cost accounting method implemented?",
+        "options": [
+            { "variant": "in five stages", "isCorrect": true },
+            { "variant": "two stages", "isCorrect": false },
+            { "variant": "three stages", "isCorrect": false },
+            { "variant": "four stages", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What work is performed in the second stage of the cost accounting method?",
+        "options": [
+            {
+                "variant": "determination of the amount of equivalent units when calculating the unit cost by cost items",
+                "isCorrect": true
+            },
+            {
+                "variant": "Calculate the physical quantity of units",
+                "isCorrect": false
+            },
+            {
+                "variant": "determination of the total cost by cost items and according to the data of the production process account",
+                "isCorrect": false
+            },
+            { "variant": "calculate unit cost", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What work is performed in the third stage of the cost accounting method?",
+        "options": [
+            {
+                "variant": "Determination of total cost by cost items and according to the data of the production process account",
+                "isCorrect": true
+            },
+            {
+                "variant": "Determination of the amount of equivalent units when calculating the unit cost by cost items",
+                "isCorrect": false
+            },
+            {
+                "variant": "Calculate the physical quantity of units",
+                "isCorrect": false
+            },
+            { "variant": "calculate unit cost", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What work is performed in the fourth stage of the actual cost accounting method?",
+        "options": [
+            {
+                "variant": "Calculation of the cost of the equivalent unit",
+                "isCorrect": true
+            },
+            {
+                "variant": "Determination of the amount of equivalent units when calculating the unit cost by cost items",
+                "isCorrect": false
+            },
+            {
+                "variant": "Determination of the total cost by cost items and according to the data of the production process account",
+                "isCorrect": false
+            },
+            {
+                "variant": "Calculate the physical quantity of units",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the fifth stage of the actual cost accounting method?",
+        "options": [
+            {
+                "variant": "Breakdown of cost by fully completed units and units at the end of the production process",
+                "isCorrect": true
+            },
+            {
+                "variant": "determining the amount of equivalent units when calculating the unit cost by cost items",
+                "isCorrect": false
+            },
+            {
+                "variant": "Determination of the total cost by cost items and according to the data of the production process account",
+                "isCorrect": false
+            },
+            { "variant": "calculate unit cost", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What is the FIFO method?",
+        "options": [
+            {
+                "variant": "First purchased or first produced inventory items will be taken into first production",
+                "isCorrect": true
+            },
+            {
+                "variant": "in this case, the cost of inventories released or sold for each production is precisely identified, to which purchase they relate.",
+                "isCorrect": false
+            },
+            {
+                "variant": "at the beginning of the reporting period, the cost of each analogous substance is determined based on the weighted average value, and during the period - based on the balance of inventories and the weighted average value of the cost of acquired or produced substances.",
+                "isCorrect": false
+            },
+            {
+                "variant": "last purchased or last produced inventory items are transferred to the first production",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "This is a moderately weighted method...",
+        "options": [
+            {
+                "variant": "at the beginning of the reporting period, the cost of each analogous substance is determined based on the weighted average value, and during the period - based on the balance of inventories and the weighted average value of the cost of acquired or produced substances",
+                "isCorrect": true
+            },
+            {
+                "variant": "First-purchased or first-produced inventory items are transferred to the first production",
+                "isCorrect": false
+            },
+            {
+                "variant": "in this case, the cost of inventories released or sold for each production is precisely identified, to which purchase they relate.",
+                "isCorrect": false
+            },
+            {
+                "variant": "last purchased or last produced inventory items are transferred to the first production",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the LIFO method?",
+        "options": [
+            {
+                "variant": "last purchased or last produced inventory items are taken to the first production",
+                "isCorrect": true
+            },
+            {
+                "variant": "in this case, the cost of inventories released or sold for each production is precisely identified, to which purchase they relate.",
+                "isCorrect": false
+            },
+            {
+                "variant": "at the beginning of the reporting period, the cost of each analogous substance is determined based on the weighted average value, and during the period - based on the balance of inventories and the weighted average value of the cost of acquired or produced substances.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the first purchased or first produced inventory items are taken into the first production",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What system for determining reserves in the reporting period is widely used in foreign practice?",
+        "options": [
+            {
+                "variant": "periodic and continuous inventory accounting systems",
+                "isCorrect": true
+            },
+            { "variant": "Periodic reserve systems", "isCorrect": false },
+            { "variant": "continuous metering systems", "isCorrect": false },
+            {
+                "variant": "sequential and continuous inventory accounting systems",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "In relation to which of the following does IFRS No. 16 not apply?",
+        "options": [
+            {
+                "variant": "Agricultural-related biological assets",
+                "isCorrect": true
+            },
+            {
+                "variant": "Recognition and valuation of assets related to exploration and valuation (IFRS No. 6 \"Exploration and Valuation of Mineral Reserves\")",
+                "isCorrect": false
+            },
+            {
+                "variant": "right to use subsoil and minerals, in particular, oil, natural gas and other non-renewable resources",
+                "isCorrect": false
+            },
+            { "variant": "all answers are correct", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "In the process of applying IFRS 16, the requirements of which standards are also taken into account?",
+        "options": [
+            { "variant": "IAS No 36, IAS No 37, IAS No 40", "isCorrect": true },
+            {
+                "variant": "IFRS No. 38, IFRS No. 37, IFRS No. 40",
+                "isCorrect": false
+            },
+            {
+                "variant": "IFRS No. 2, IFRS No. 37, IFRS No. 40",
+                "isCorrect": false
+            },
+            {
+                "variant": "IFRS No. 9, IFRS No. 37, IFRS No. 40",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Depression is...",
+        "options": [
+            {
+                "variant": "the systematic decrease in the depreciation value of assets during their useful life",
+                "isCorrect": true
+            },
+            {
+                "variant": "actual expenses reflected in the financial statements for the acquisition of assets at residual value",
+                "isCorrect": false
+            },
+            {
+                "variant": "monetary funds or cash equivalents, or the fair value of other compensations, or structures, paid for the acquisition of assets at the time of their acquisition.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an asset recognized in the balance sheet after deducting the amount of accumulated depreciation and impairment of assets.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Depression value is...",
+        "options": [
+            {
+                "variant": "actual expenses reflected in the financial statements for the acquisition of assets at residual value",
+                "isCorrect": true
+            },
+            {
+                "variant": "the systematic decrease in the depreciation value of assets during their useful life.",
+                "isCorrect": false
+            },
+            {
+                "variant": "monetary funds or cash equivalents, or the fair value of other compensations, or structures, paid for the acquisition of assets at the time of their acquisition.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an asset recognized in the balance sheet after deducting the amount of accumulated depreciation and impairment of assets.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Actual expenses are...",
+        "options": [
+            {
+                "variant": "is the fair value of funds or cash equivalents or other compensation paid at the time of the acquisition of assets or facilities",
+                "isCorrect": true
+            },
+            {
+                "variant": "actual expenses reflected in the financial statements for the acquisition of assets at residual value",
+                "isCorrect": false
+            },
+            {
+                "variant": "is the systematic decrease in the depreciation value of assets during their useful life.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an asset recognized in the balance sheet after deducting the accumulated depreciation and impairment of assets.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The book value is...",
+        "options": [
+            {
+                "variant": "is an asset recognized in the balance sheet after deducting the amount of accumulated depreciation and impairment of assets",
+                "isCorrect": true
+            },
+            {
+                "variant": "actual expenses reflected in the financial statements for the acquisition of assets at residual value",
+                "isCorrect": false
+            },
+            {
+                "variant": "monetary funds or cash equivalents, or the fair value of other compensations, or structures, paid for the acquisition of assets at the time of their acquisition.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the systematic decrease in the depreciation value of assets during their useful life.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to the standard, when are fixed assets recognized as assets?",
+        "options": [
+            {
+                "variant": "it is quite likely that the enterprise will receive economic benefits associated with the use of assets, and the value of the asset for the enterprise can be reliably assessed",
+                "isCorrect": true
+            },
+            {
+                "variant": "it is highly probable that the enterprise will receive economic benefits associated with the use of assets.",
+                "isCorrect": false
+            },
+            {
+                "variant": "the value of the asset for the enterprise can be reliably assessed.",
+                "isCorrect": false
+            },
+            {
+                "variant": "it can be asserted with great probability that the enterprise will receive economic benefits associated with the sale of assets.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Direct costs for transporting the asset to its intended location and bringing it to working condition.",
+        "options": [
+            {
+                "variant": "is an element of the initial cost of fixed assets",
+                "isCorrect": true
+            },
+            {
+                "variant": "is an element of the initial cost of intangible assets",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an element of the initial cost of inventory items",
+                "isCorrect": false
+            },
+            {
+                "variant": "is an element of the initial cost of capital investments.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How many methods are there for calculating depreciation on fixed assets?",
+        "options": [
+            { "variant": "4 types", "isCorrect": true },
+            { "variant": "2 types", "isCorrect": false },
+            { "variant": "5 types", "isCorrect": false },
+            { "variant": "3 types", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Intangible assets are...",
+        "options": [
+            {
+                "variant": "identified non-monetary (non-cash), non-physical asset held for production or provision of goods and services, lease to others, or use for administrative purposes",
+                "isCorrect": true
+            },
+            {
+                "variant": "material assets with a service life of more than one year",
+                "isCorrect": false
+            },
+            {
+                "variant": "an identified non-monetary (non-cash), physical asset held for production or provision of goods and services, lease to others, or use for administrative purposes",
+                "isCorrect": false
+            },
+            {
+                "variant": "Identified monetary, non-physical asset held for production or provision of goods and services, lease to others, or use for administrative purposes",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The depreciable amount of intangible assets is...",
+        "options": [
+            {
+                "variant": "asset value less residual value or other amount that replaces cost",
+                "isCorrect": true
+            },
+            {
+                "variant": "the excess of the carrying amount of an asset over its recoverable amount",
+                "isCorrect": false
+            },
+            {
+                "variant": "the pre-calculated amount received from the disposal of the asset after deducting the costs associated with the disposal of the asset when the enterprise at the current moment of time reaches the age and condition of this asset at the end of its useful life",
+                "isCorrect": false
+            },
+            {
+                "variant": "is a time period during which the asset is actually available for use by the enterprise",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The useful life of intangible assets is...",
+        "options": [
+            {
+                "variant": "is a period of time during which the asset is actually available for use by the enterprise",
+                "isCorrect": true
+            },
+            {
+                "variant": "the portion of the asset's carrying amount exceeding its recoverable amount.",
+                "isCorrect": false
+            },
+            {
+                "variant": "pre-calculated amount received from the disposal of the asset after deducting the costs associated with the disposal of the asset when the enterprise at the current moment of time reaches the age and condition of this asset at the end of its useful life.",
+                "isCorrect": false
+            },
+            {
+                "variant": "residual value less asset value or other substituting cost",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "A long-term asset classified as intended for sale is...",
+        "options": [
+            {
+                "variant": "is a long-term asset, the carrying amount of which is mainly covered by sales transactions, not by its use",
+                "isCorrect": true
+            },
+            {
+                "variant": "A group of assets undergoing sale or other issuance, through which liabilities directly related to these assets are transferred as a result of a single transaction",
+                "isCorrect": false
+            },
+            {
+                "variant": "the pre-calculated amount received from the disposal of the asset after deducting the costs associated with the disposal of the asset when the enterprise at the current moment of time reaches the age and condition at the end of the useful life of this asset.",
+                "isCorrect": false
+            },
+            {
+                "variant": "is a time period during which the asset is actually available for use by the enterprise",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How are intangible assets valued in their initial state?",
+        "options": [
+            { "variant": "by cost", "isCorrect": true },
+            { "variant": "at the selling price", "isCorrect": false },
+            { "variant": "on purchase", "isCorrect": false },
+            { "variant": "on expenses", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Is depreciation calculated on intangible assets for which it is impossible to determine a specific useful life?",
+        "options": [
+            { "variant": "will not be depreciated", "isCorrect": true },
+            { "variant": "is depreciated", "isCorrect": false },
+            {
+                "variant": "Depreciated for a period of 5 years",
+                "isCorrect": false
+            },
+            {
+                "variant": "Depreciated for a period of 10 years",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Classes of intangible assets are...",
+        "options": [
+            {
+                "variant": "consists of groups similar in characteristics and divided according to how they are used in business activities",
+                "isCorrect": true
+            },
+            {
+                "variant": "consists of groups distinguished by similarity in characteristics",
+                "isCorrect": false
+            },
+            {
+                "variant": "consists of groups distinguished by how they are used in the activities of the enterprise",
+                "isCorrect": false
+            },
+            {
+                "variant": "intangible assets cannot be classified.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the purpose of IFRS 5 \"Long-term Assets Intended for Sale and Non-Continuing Activities\"?",
+        "options": [
+            {
+                "variant": "is a clarification of the procedure for accounting for assets intended for sale, as well as disclosure of information about the liquidated activity",
+                "isCorrect": true
+            },
+            {
+                "variant": "determines the procedure for calculating income tax",
+                "isCorrect": false
+            },
+            {
+                "variant": "explaining to users of financial statements the importance of balance sheet and off-balance sheet instruments from the perspective of the company's financial position.",
+                "isCorrect": false
+            },
+            {
+                "variant": "mandatory recognition of expected credit losses throughout the life of all financial instruments of the company, since there is a significant increase in credit risk after initial recognition.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the purpose of IAS 36 \"Impairment of Assets\"?",
+        "options": [
+            {
+                "variant": "establishes a procedure for accounting for the assets of enterprises in an amount not exceeding their recoverable amount",
+                "isCorrect": true
+            },
+            {
+                "variant": "clarification of the procedure for accounting for assets intended for sale, as well as disclosure of information about the liquidated activity",
+                "isCorrect": false
+            },
+            {
+                "variant": "determines the procedure for calculating income tax",
+                "isCorrect": false
+            },
+            {
+                "variant": "explaining to users of financial statements the importance of balance sheet and off-balance sheet instruments from the perspective of the company's financial position.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The damage from devaluation is...",
+        "options": [
+            {
+                "variant": "is the excess of the carrying amount of assets or generating units over the recoverable amount",
+                "isCorrect": true
+            },
+            {
+                "variant": "the discounted value of predetermined future cash expected from the continuation of use of the asset and its disposal at the end of its useful life",
+                "isCorrect": false
+            },
+            {
+                "variant": "the value that is higher than the fair value after deducting selling expenses or the value of use is the value.",
+                "isCorrect": false
+            },
+            {
+                "variant": "value after deducting accrued depreciation charges and accrued impairment losses",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Recognition and assessment of impairment damage is...",
+        "options": [
+            {
+                "variant": "if the recoverable amount of an asset is less than its carrying amount, the carrying amount of this asset is reduced to the recoverable amount. such a reduction is called impairment loss.",
+                "isCorrect": true
+            },
+            {
+                "variant": "if the recoverable amount of an asset is greater than its carrying amount, the carrying amount of that asset is reduced to the recoverable amount. such a reduction is called impairment loss.",
+                "isCorrect": false
+            },
+            {
+                "variant": "if the recoverable amount of an asset is less than its carrying amount, the carrying amount of that asset is increased to the recoverable amount. such a reduction is called impairment loss.",
+                "isCorrect": false
+            },
+            {
+                "variant": "if the depreciation value of an asset is less than its carrying amount, the carrying amount of this asset is reduced to the recoverable amount. such a reduction is called impairment loss.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What do you understand by compensation for losses from devaluation?",
+        "options": [
+            {
+                "variant": "at the end of each reporting period, the enterprise must determine whether the indices of impairment losses recognized in previous periods for an asset other than goodwill are no longer valid or have decreased",
+                "isCorrect": true
+            },
+            {
+                "variant": "at the beginning of each reporting period, it is necessary to determine whether the indices of impairment losses recognized in previous periods are no longer valid or have decreased for an asset that differs from goodwill.",
+                "isCorrect": false
+            },
+            {
+                "variant": "at the end of each reporting period, the enterprise must determine whether the indices of impairment losses recognized in subsequent periods are no longer valid or have decreased for an asset other than goodwill.",
+                "isCorrect": false
+            },
+            {
+                "variant": "at the beginning of each reporting period, it is necessary to determine whether the indices of impairment losses recognized in subsequent periods are no longer valid or have decreased for an asset that differs from goodwill.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the purpose of IFRS 13 \"Fair Valuation\"?",
+        "options": [
+            {
+                "variant": "price determination, at which voluntary transactions for the sale of assets (transfer of liabilities) were carried out by market participants in the organized market on the valuation date under current market conditions",
+                "isCorrect": true
+            },
+            {
+                "variant": "clarification of the procedure for accounting for assets intended for sale, as well as disclosure of information about the liquidated activity",
+                "isCorrect": false
+            },
+            {
+                "variant": "determines the procedure for calculating income tax",
+                "isCorrect": false
+            },
+            {
+                "variant": "explaining to users of financial statements the importance of balance sheet and off-balance sheet instruments from the perspective of the company's financial position.",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the market approach of the valuation method?",
+        "options": [
+            {
+                "variant": "according to which identical comparable (i.e., analogous) assets, liabilities, or groups of assets and liabilities, such as those arising from market transactions with businesses, use price and other relevant information",
+                "isCorrect": true
+            },
+            {
+                "variant": "it is used to convert future amounts (e.g., cash flows or income and expenses) into a single (i.e., discounted) amount at the current moment.",
+                "isCorrect": false
+            },
+            {
+                "variant": "as a result of its application, the amount required to replace the production capacity of the asset (referred to as the present replacement cost) is reflected.",
+                "isCorrect": false
+            },
+            {
+                "variant": "initial data, which are created using market data, which can include general accessible information about real events or transactions, representing assumptions and used by market participants to set prices for assets or liabilities",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the income approach of the valuation method?",
+        "options": [
+            {
+                "variant": "with which future amounts (for example, cash flows or income and expenses) are converted into a single (i.e., discounted) amount at the current moment",
+                "isCorrect": true
+            },
+            {
+                "variant": "in accordance with which identical comparable (i.e., analogous) assets, liabilities, or groups of assets and liabilities, such as those arising from market transactions with businesses, use price and other relevant information.",
+                "isCorrect": false
+            },
+            {
+                "variant": "as a result of its application, the amount required to replace the production capacity of the asset (referred to as the present replacement cost) is reflected.",
+                "isCorrect": false
+            },
+            {
+                "variant": "initial data, which are created using market data, which can include general accessible information about real events or transactions, which represents assumptions and is used by market participants to set prices for assets or liabilities",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the cost approach of the valuation method?",
+        "options": [
+            {
+                "variant": "reflects the amount required to replace the production capacity of the asset (referred to as the present replacement value) as a result of its application",
+                "isCorrect": true
+            },
+            {
+                "variant": "With its help, future amounts (for example, cash flows or income and expenses) are converted into a single (i.e., discounted) amount at the current moment.",
+                "isCorrect": false
+            },
+            {
+                "variant": "in accordance with which identical comparable (i.e., analogous) assets, liabilities, or groups of assets and liabilities, such as those arising from market transactions with businesses, use price and other relevant information.",
+                "isCorrect": false
+            },
+            {
+                "variant": "initial data, which are created using market data, which can include general accessible information about real events or transactions, which represents assumptions and is used by market participants to set prices for assets or liabilities",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Are there several approaches to the assessment method?",
+        "options": [
+            { "variant": "three", "isCorrect": true },
+            { "variant": "two", "isCorrect": false },
+            { "variant": "four", "isCorrect": false },
+            { "variant": "five", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "How many levels does it divide the source data for the valuation methods it uses to establish a fair value?",
+        "options": [
+            { "variant": "three", "isCorrect": true },
+            { "variant": "two", "isCorrect": false },
+            { "variant": "four", "isCorrect": false },
+            { "variant": "five", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "The first level of initial data for determining fair value is...",
+        "options": [
+            {
+                "variant": "a quoted price for these identical assets or liabilities in an active market, which the company has access to on the valuation date",
+                "isCorrect": true
+            },
+            {
+                "variant": "initial data that are not first-order quoted assets, which are directly or indirectly observable in relation to assets or liabilities",
+                "isCorrect": false
+            },
+            {
+                "variant": "Unobservable inputs for assets or liabilities",
+                "isCorrect": false
+            },
+            {
+                "variant": "are initial data, which are created using market data",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Secondary inputs for determining fair value are...",
+        "options": [
+            {
+                "variant": "initial data that are not first-order quoted assets that are directly or indirectly observable in relation to assets or liabilities",
+                "isCorrect": true
+            },
+            {
+                "variant": "a quoted price for these identical assets or liabilities in an active market that the company has access to on the valuation date.",
+                "isCorrect": false
+            },
+            {
+                "variant": "Unobservable inputs for assets or liabilities",
+                "isCorrect": false
+            },
+            {
+                "variant": "are initial data, which are created using market data",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The third level of initial data for determining fair value is...",
+        "options": [
+            {
+                "variant": "unobservable inputs for assets or liabilities",
+                "isCorrect": true
+            },
+            {
+                "variant": "initial data that are not first-order quoted assets, which are directly or indirectly observable in relation to assets or liabilities",
+                "isCorrect": false
+            },
+            {
+                "variant": "a quoted price for these identical assets or liabilities in an active market that the company has access to on the valuation date.",
+                "isCorrect": false
+            },
+            {
+                "variant": "are initial data, which are created using market data",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "According to IAS 16, which of the following is a defining characteristic of Property, Plant, and Equipment (PPE)?",
+        "options": [
+            {
+                "variant": "They are expected to be used during more than one period",
+                "isCorrect": true
+            },
+            {
+                "variant": "They are held for sale in the ordinary course of business",
+                "isCorrect": false
+            },
+            {
+                "variant": "They are non-monetary assets without physical substance",
+                "isCorrect": false
+            },
+            {
+                "variant": "They are always measured at fair value",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which two criteria must be met for an item of PPE or an Intangible Asset to be recognized as an asset?",
+        "options": [
+            {
+                "variant": "It is probable that future economic benefits will flow to the entity, and the cost can be measured reliably",
+                "isCorrect": true
+            },
+            {
+                "variant": "The asset must have a physical form and be legally owned",
+                "isCorrect": false
+            },
+            {
+                "variant": "The asset must be fully paid for and have a lifespan of over 5 years",
+                "isCorrect": false
+            },
+            {
+                "variant": "The asset must be generating revenue immediately and have zero salvage value",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the primary purpose for holding investment property under IAS 40?",
+        "options": [
+            {
+                "variant": "To earn rentals or for capital appreciation",
+                "isCorrect": true
+            },
+            { "variant": "For administrative use", "isCorrect": false },
+            {
+                "variant": "For sale in the ordinary course of business",
+                "isCorrect": false
+            },
+            { "variant": "For use in production of goods", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which of the following is not investment property?",
+        "options": [
+            { "variant": "Owner-occupied building", "isCorrect": true },
+            {
+                "variant": "Land held for long-term capital appreciation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Building leased out under operating leases",
+                "isCorrect": false
+            },
+            {
+                "variant": "Vacant building held to be leased out",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Investment property includes property held by a lessee as a right-of-use asset if:",
+        "options": [
+            {
+                "variant": "It is held to earn rentals or capital appreciation",
+                "isCorrect": true
+            },
+            { "variant": "It is held for resale", "isCorrect": false },
+            {
+                "variant": "It is held for administrative use",
+                "isCorrect": false
+            },
+            {
+                "variant": "The lease is a finance lease only",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which model(s) can an entity choose for subsequent measurement of investment property?",
+        "options": [
+            {
+                "variant": "Either the fair value model or cost model",
+                "isCorrect": true
+            },
+            { "variant": "Fair value model only", "isCorrect": false },
+            { "variant": "Cost model only", "isCorrect": false },
+            { "variant": "Revaluation model", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Under the fair value model, changes in fair value are:",
+        "options": [
+            { "variant": "Recognised in profit or loss", "isCorrect": true },
+            { "variant": "Ignored", "isCorrect": false },
+            { "variant": "Recognised in OCI", "isCorrect": false },
+            { "variant": "Recognised in equity", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Initial measurement of investment property is at:",
+        "options": [
+            {
+                "variant": "Historical cost including transaction costs",
+                "isCorrect": true
+            },
+            { "variant": "Fair value", "isCorrect": false },
+            { "variant": "Net realisable value", "isCorrect": false },
+            {
+                "variant": "Carrying amount of a replaced part",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which of the following costs are not included in the cost of investment property?",
+        "options": [
+            { "variant": "Abnormal wastage of materials", "isCorrect": true },
+            { "variant": "Legal fees", "isCorrect": false },
+            { "variant": "Property transfer taxes", "isCorrect": false },
+            { "variant": "Transaction costs", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Day-to-day servicing costs of investment property are:",
+        "options": [
+            {
+                "variant": "Recognised in profit or loss when incurred",
+                "isCorrect": true
+            },
+            { "variant": "Capitalised", "isCorrect": false },
+            { "variant": "Added to carrying amount", "isCorrect": false },
+            { "variant": "Deferred as a prepaid asset", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which condition must be met for a transfer to or from investment property?",
+        "options": [
+            {
+                "variant": "Evidence that a change in use has occurred",
+                "isCorrect": true
+            },
+            { "variant": "Management's intention changes", "isCorrect": false },
+            {
+                "variant": "The property is fully depreciated",
+                "isCorrect": false
+            },
+            { "variant": "The fair value model is applied", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "A building previously owner-occupied becomes leased out. It should be reclassified to:",
+        "options": [
+            { "variant": "Investment property", "isCorrect": true },
+            { "variant": "PPE", "isCorrect": false },
+            { "variant": "Inventory", "isCorrect": false },
+            { "variant": "Intangible assets", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "If an entity cannot reliably measure fair value on initial recognition, it must:",
+        "options": [
+            {
+                "variant": "Use cost model until fair value becomes measurable",
+                "isCorrect": true
+            },
+            { "variant": "Always use fair value model", "isCorrect": false },
+            { "variant": "Stop recognising the property", "isCorrect": false },
+            { "variant": "Use net realisable value", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Under the cost model, the entity must still disclose:",
+        "options": [
+            {
+                "variant": "Fair value of investment property",
+                "isCorrect": true
+            },
+            { "variant": "Present value of rents", "isCorrect": false },
+            {
+                "variant": "Fair value only if it is reliably measurable",
+                "isCorrect": false
+            },
+            {
+                "variant": "No fair value disclosures required",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which of the following is considered evidence of change in use?",
+        "options": [
+            { "variant": "Ending owner-occupation", "isCorrect": true },
+            {
+                "variant": "Future intention to sell the building",
+                "isCorrect": false
+            },
+            { "variant": "Management discussion only", "isCorrect": false },
+            { "variant": "Budget documents only", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Fair value of investment property should reflect:",
+        "options": [
+            { "variant": "Market participant assumptions", "isCorrect": true },
+            { "variant": "Historical prices", "isCorrect": false },
+            { "variant": "Entity-specific assumptions", "isCorrect": false },
+            { "variant": "Net realisable value", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "If property is transferred from investment property (fair value model) to PPE, the deemed cost under IAS 16 is:",
+        "options": [
+            {
+                "variant": "Fair value at the date of transfer",
+                "isCorrect": true
+            },
+            { "variant": "Previous carrying amount", "isCorrect": false },
+            { "variant": "Zero", "isCorrect": false },
+            { "variant": "Original cost", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "An investment property is derecognised when:",
+        "options": [
+            {
+                "variant": "It is sold or no future economic benefits are expected",
+                "isCorrect": true
+            },
+            { "variant": "Management decides to sell", "isCorrect": false },
+            { "variant": "Tenant vacates", "isCorrect": false },
+            { "variant": "Depreciated to zero", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Compensation from third parties for destroyed investment property is recognised:",
+        "options": [
+            {
+                "variant": "When compensation becomes receivable",
+                "isCorrect": true
+            },
+            { "variant": "When received", "isCorrect": false },
+            { "variant": "When claim is filed", "isCorrect": false },
+            { "variant": "At disposal date", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which is an example of investment property?",
+        "options": [
+            {
+                "variant": "Office building leased out with insignificant ancillary services",
+                "isCorrect": true
+            },
+            {
+                "variant": "Hotel providing significant services",
+                "isCorrect": false
+            },
+            {
+                "variant": "Building held for use by employees",
+                "isCorrect": false
+            },
+            { "variant": "Property developed for sale", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "If an entity uses the fair value model, depreciation is:",
+        "options": [
+            { "variant": "Not required", "isCorrect": true },
+            { "variant": "Required annually", "isCorrect": false },
+            { "variant": "Optional", "isCorrect": false },
+            { "variant": "Required for land only", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Under IAS 40, fair value is based on:",
+        "options": [
+            {
+                "variant": "Price in an orderly transaction between market participants",
+                "isCorrect": true
+            },
+            { "variant": "Seller's asking price", "isCorrect": false },
+            {
+                "variant": "Amount paid to acquire the asset",
+                "isCorrect": false
+            },
+            {
+                "variant": "Historical cost minus impairment",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What are biological assets according to IAS 41?",
+        "options": [
+            {
+                "variant": "Living plants and animals controlled by an entity",
+                "isCorrect": true
+            },
+            { "variant": "Non-living natural resources", "isCorrect": false },
+            { "variant": "Intangible agricultural assets", "isCorrect": false },
+            { "variant": "Agricultural machines", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Biological assets are unique because their value is influenced by:",
+        "options": [
+            { "variant": "Biological transformation", "isCorrect": true },
+            { "variant": "Government regulations", "isCorrect": false },
+            { "variant": "Fixed depreciation rates", "isCorrect": false },
+            { "variant": "Technological development", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "IAS 41 was initially issued in:",
+        "options": [
+            { "variant": "2001", "isCorrect": true },
+            { "variant": "1999", "isCorrect": false },
+            { "variant": "2002", "isCorrect": false },
+            { "variant": "2010", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Bearer plants are accounted for under which standard?",
+        "options": [
+            { "variant": "IAS 16", "isCorrect": true },
+            { "variant": "IAS 2", "isCorrect": false },
+            { "variant": "IAS 38", "isCorrect": false },
+            { "variant": "IFRS 9", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Biological assets must be measured at:",
+        "options": [
+            { "variant": "Fair value less costs to sell", "isCorrect": true },
+            { "variant": "Net present value", "isCorrect": false },
+            { "variant": "Historical cost", "isCorrect": false },
+            {
+                "variant": "Fair market price excluding costs",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Changes in fair value of biological assets are recognized:",
+        "options": [
+            { "variant": "in profit or loss", "isCorrect": true },
+            { "variant": "in equity", "isCorrect": false },
+            { "variant": "in retained earnings", "isCorrect": false },
+            { "variant": "in OCI", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "If fair value cannot be measured reliably, an entity may use:",
+        "options": [
+            { "variant": "Cost model", "isCorrect": true },
+            { "variant": "Revaluation model", "isCorrect": false },
+            { "variant": "Impairment-only model", "isCorrect": false },
+            { "variant": "Replacement value", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "What happens after agricultural produce is harvested?",
+        "options": [
+            {
+                "variant": "It becomes inventory under IAS 2",
+                "isCorrect": true
+            },
+            { "variant": "It is measured using PPE rules", "isCorrect": false },
+            { "variant": "It remains under IAS 41", "isCorrect": false },
+            { "variant": "It is expensed immediately", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which is an example of a consumable biological asset?",
+        "options": [
+            {
+                "variant": "Livestock intended for slaughter",
+                "isCorrect": true
+            },
+            { "variant": "Rubber trees", "isCorrect": false },
+            { "variant": "Milk", "isCorrect": false },
+            { "variant": "Grapevines", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which term refers to the creation of additional biological assets?",
+        "options": [
+            { "variant": "Procreation", "isCorrect": true },
+            { "variant": "Growth", "isCorrect": false },
+            { "variant": "Production", "isCorrect": false },
+            { "variant": "Degeneration", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Biological transformation includes all EXCEPT:",
+        "options": [
+            { "variant": "Depreciation", "isCorrect": true },
+            { "variant": "Production", "isCorrect": false },
+            { "variant": "Procreation", "isCorrect": false },
+            { "variant": "Growth", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Under IAS 16, which of the following costs is NOT included in the initial measurement of an item of PPE?",
+        "options": [
+            {
+                "variant": "Costs of opening a new facility or introducing a new product (e.g., advertising/training)",
+                "isCorrect": true
+            },
+            {
+                "variant": "Import duties and non-refundable purchase taxes",
+                "isCorrect": false
+            },
+            {
+                "variant": "Costs of site preparation and installation",
+                "isCorrect": false
+            },
+            {
+                "variant": "Estimated costs of dismantling and removing the asset",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How are \"Research\" costs treated under IAS 38?",
+        "options": [
+            {
+                "variant": "They are always expensed as incurred because future benefits are too uncertain",
+                "isCorrect": true
+            },
+            {
+                "variant": "They are capitalized if they exceed a certain material threshold",
+                "isCorrect": false
+            },
+            {
+                "variant": "They are capitalized and amortized over 5 years",
+                "isCorrect": false
+            },
+            {
+                "variant": "They are recognized as an asset if the project is technically feasible",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Under IAS 38, \"Development\" costs can be capitalized only if the entity can demonstrate several criteria (often summarized as PIRATE). Which of the following is ONE of those criteria?",
+        "options": [
+            {
+                "variant": "The technical feasibility of completing the intangible asset so that it will be available for use or sale",
+                "isCorrect": true
+            },
+            {
+                "variant": "The asset has been fully paid for in cash",
+                "isCorrect": false
+            },
+            {
+                "variant": "The research phase cost less than the development phase",
+                "isCorrect": false
+            },
+            {
+                "variant": "The asset has a useful life of at least 20 years",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which measurement model allows an entity to carry an asset at its Fair Value at the date of revaluation less subsequent depreciation and impairment?",
+        "options": [
+            { "variant": "The Revaluation Model", "isCorrect": true },
+            { "variant": "The Cost Model", "isCorrect": false },
+            { "variant": "The Amortization Model", "isCorrect": false },
+            { "variant": "The Net Present Value Model", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "If an entity uses the Revaluation Model for IAS 16, how is a revaluation increase (gain) generally recognized?",
+        "options": [
+            {
+                "variant": "In Other Comprehensive Income (OCI) and accumulated in equity under \"Revaluation Surplus\"",
+                "isCorrect": true
+            },
+            {
+                "variant": "As revenue in the Profit & Loss statement",
+                "isCorrect": false
+            },
+            { "variant": "As a reduction of liability", "isCorrect": false },
+            {
+                "variant": "It is not recognized until the asset is sold",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "For an Intangible Asset to be revalued under the Revaluation Model (IAS 38), what specific condition must be met?",
+        "options": [
+            {
+                "variant": "The fair value must be determined by reference to an Active Market",
+                "isCorrect": true
+            },
+            {
+                "variant": "The asset must be over 10 years old",
+                "isCorrect": false
+            },
+            {
+                "variant": "The asset must have a finite useful life",
+                "isCorrect": false
+            },
+            {
+                "variant": "The asset must be internally generated",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "What is the correct accounting treatment for an intangible asset with an indefinite useful life?",
+        "options": [
+            {
+                "variant": "It is not amortized but is tested for impairment annually",
+                "isCorrect": true
+            },
+            {
+                "variant": "It is amortized over a maximum of 20 years",
+                "isCorrect": false
+            },
+            {
+                "variant": "It is expensed immediately upon purchase",
+                "isCorrect": false
+            },
+            {
+                "variant": "It is amortized using the double-declining balance method",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which of the following is an example of an \"identifiable\" intangible asset under IAS 38?",
+        "options": [
+            {
+                "variant": "A patent acquired that arises from legal rights",
+                "isCorrect": true
+            },
+            { "variant": "Internally generated Goodwill", "isCorrect": false },
+            { "variant": "Staff training quality", "isCorrect": false },
+            { "variant": "Market share presence", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Depreciation of a tangible asset begins when:",
+        "options": [
+            {
+                "variant": "The asset is available for use in the location and condition necessary for it to operate",
+                "isCorrect": true
+            },
+            { "variant": "The asset is purchased", "isCorrect": false },
+            {
+                "variant": "The asset generates its first dollar of revenue",
+                "isCorrect": false
+            },
+            { "variant": "The asset is fully paid for", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Which depreciation method results in a higher charge in the early years of an asset's life?",
+        "options": [
+            {
+                "variant": "Diminishing (Reducing) Balance Method",
+                "isCorrect": true
+            },
+            { "variant": "Straight-Line Method", "isCorrect": false },
+            { "variant": "Units of Production Method", "isCorrect": false },
+            { "variant": "Revaluation Method", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "Under IAS 36 (Impairment), an asset is impaired if:",
+        "options": [
+            {
+                "variant": "Its Carrying Amount exceeds its Recoverable Amount",
+                "isCorrect": true
+            },
+            {
+                "variant": "Its market value fluctuates by more than 5%",
+                "isCorrect": false
+            },
+            {
+                "variant": "Its Recoverable Amount exceeds its Carrying Amount",
+                "isCorrect": false
+            },
+            {
+                "variant": "It has been used for more than half its useful life",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "The \"Recoverable Amount\" of an asset is defined as:",
+        "options": [
+            {
+                "variant": "The higher of its Fair Value less costs of disposal and its Value in Use",
+                "isCorrect": true
+            },
+            {
+                "variant": "The lower of its Cost and Net Realizable Value",
+                "isCorrect": false
+            },
+            {
+                "variant": "Its original purchase price minus depreciation",
+                "isCorrect": false
+            },
+            {
+                "variant": "The exact amount it can be sold for in a distress sale",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How is \"Value in Use\" calculated for impairment testing?",
+        "options": [
+            {
+                "variant": "By calculating the Present Value (PV) of estimated future cash flows expected from the asset",
+                "isCorrect": true
+            },
+            {
+                "variant": "By asking a third-party valuer for a quote",
+                "isCorrect": false
+            },
+            {
+                "variant": "By deducting selling costs from the market price",
+                "isCorrect": false
+            },
+            {
+                "variant": "By summing the historical costs incurred to build the asset",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "When is an item of Property, Plant, and Equipment derecognized?",
+        "options": [
+            {
+                "variant": "On disposal or when no future economic benefits are expected from its use or disposal",
+                "isCorrect": true
+            },
+            { "variant": "When it is fully depreciated", "isCorrect": false },
+            {
+                "variant": "When the market value drops below cost",
+                "isCorrect": false
+            },
+            {
+                "variant": "At the end of the financial year",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "How is the gain or loss on the disposal of a standard PPE asset recognized?",
+        "options": [
+            {
+                "variant": "In Profit or Loss (Income Statement)",
+                "isCorrect": true
+            },
+            {
+                "variant": "As a direct increase/decrease in Equity",
+                "isCorrect": false
+            },
+            { "variant": "In Other Comprehensive Income", "isCorrect": false },
+            {
+                "variant": "It is deferred until a replacement asset is bought",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Can an impairment loss recognized for Goodwill be reversed in a subsequent period under IFRS?",
+        "options": [
+            { "variant": "No, never", "isCorrect": true },
+            { "variant": "Yes, if the market recovers", "isCorrect": false },
+            {
+                "variant": "Yes, but only up to 50% of the original loss",
+                "isCorrect": false
+            },
+            {
+                "variant": "Yes, if the goodwill was purchased within the last 12 months",
+                "isCorrect": false
+            }
+        ]
+    },
+    {
+        "question": "Which of the following items is excluded from the scope of IAS 38 (Intangible Assets) because it is covered by another standard?",
+        "options": [
+            {
+                "variant": "Goodwill acquired in a business combination (IFRS 3)",
+                "isCorrect": true
+            },
+            { "variant": "Computer Software", "isCorrect": false },
+            { "variant": "Patents", "isCorrect": false },
+            { "variant": "Copyrights", "isCorrect": false }
+        ]
+    },
+    {
+        "question": "If an entity purchases an intangible asset separately (e.g., buys a license), how is it initially measured?",
+        "options": [
+            { "variant": "At Cost", "isCorrect": true },
+            { "variant": "At Fair Value", "isCorrect": false },
+            { "variant": "At Nominal Value", "isCorrect": false },
+            { "variant": "At Net Realizable Value", "isCorrect": false }
+        ]
+    }
+]
